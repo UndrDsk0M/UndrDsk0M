@@ -11,8 +11,6 @@
 توسعه کتابخونه های جدید و یادگیری کتابخونه و قابلیت های جدید
 </pre>
 
-- 📫 t.me/UndrDskM
-
 
 
 
@@ -36,8 +34,7 @@
 
 
 ## Connect 📲
--Email: [support@example.com](mailto:support@example.com)
-- Telegram: 
-[@undrdskm](https://t.me/undrdskm)
+📫 Email: [support@example.com](mailto:support@example.com)
+- Telegram: [@undrdskm](https://t.me/undrdskm)
 
 </div>
