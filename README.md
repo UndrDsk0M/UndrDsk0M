@@ -65,7 +65,14 @@ I hope to contribute to the programming community.<br>
 </div>
 
 ## Connections 📲
-📫 Email: [support@example.com](mailto:support@example.com)<br>
- Telegram: [@UndrDsk0M2](https://t.me/UndrDsk0M2)
+📫 Email: 
++ [support@example.com](mailto:support@example.com)
++ [contact@example.com](mailto:contact@example.com)
+  
+ Telegram:
++ [@UndrDsk0M2](https://t.me/UndrDsk0M2)
+
+  Gravator:
++ https://gravatar.com/fantasticcherryblossomef40d159a8
 
 </div>
