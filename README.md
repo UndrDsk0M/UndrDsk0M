@@ -76,3 +76,7 @@ I hope to contribute to the programming community.<br>
 + https://gravatar.com/fantasticcherryblossomef40d159a8
 
 </div>
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
